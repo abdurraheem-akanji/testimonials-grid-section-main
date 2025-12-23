@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-size: 13px;
+  background-color: hsl(214, 17%, 92%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.container {
+  max-width: 1200px;
+  padding: 2rem;
+  display: grid;
+  gap: 1.5rem;
+
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-areas:
+    "daniel daniel jonathan kira"
+    "jeanette patrick patrick kira";
+}
+.card {
+  padding: 2rem;
+  border-radius: 10px;
+  color: hsl(0, 0%, 100%);
+  position: relative;
+  line-height: 1.5;
+}
+.card h3 {
+  font-weight: 600;
+  margin: 1rem 0;
+}
+.card p {
+  color: hsl(0, 0%, 81%);
+}
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.profile img {
+  width: 35px;
+  border-radius: 50%;
+}
+.profile h4 {
+  font-size: 13px;
+  font-weight: 600;
+}
+.graduate {
+  font-size: 11px;
+  opacity: 0.5;
+}
+.Daniel {
+  grid-area: daniel;
+  background-color: hsl(263, 55%, 52%);
+}
+.Daniel img.quotation {
+  position: absolute;
+  top: 0;
+  right: 2rem;
+  opacity: 0.4;
+}
+.Jonathan {
+  grid-area: jonathan;
+  background-color: hsl(217, 19%, 35%);
+}
+.Jeanette {
+  grid-area: jeanette;
+  background-color: hsl(0, 0%, 100%);
+  color: hsl(219, 29%, 14%);
+}
+.Jeanette p,
+.Kira p {
+  color: hsl(224, 10%, 45%);
+}
+.Patrick {
+  grid-area: patrick;
+  background-color: hsl(219, 29%, 14%);
+}
+.Kira {
+  grid-area: kira;
+  background-color: hsl(0, 0%, 100%);
+  color: hsl(219, 29%, 14%);
+}
+
+
